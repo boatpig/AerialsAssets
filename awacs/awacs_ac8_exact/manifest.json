@@ -1,0 +1,786 @@
+{
+ "enemy_detected": [
+  {
+   "file": "enemy_detected/v0001_0001.wav",
+   "group": "Player_Lockon",
+   "source": "168518294.wav",
+   "ms": 661,
+   "text": "Target locked."
+  },
+  {
+   "file": "enemy_detected/v0001_0004.wav",
+   "group": "Player_Lockon",
+   "source": "1002948179.wav",
+   "ms": 574,
+   "text": "Locked on."
+  }
+ ],
+ "lock_warning": [
+  {
+   "file": "lock_warning/v0001_0005.wav",
+   "group": "Enemy_Lockon_Player",
+   "source": "319521435.wav",
+   "ms": 1104,
+   "text": "The enemy's locked on you."
+  },
+  {
+   "file": "lock_warning/v0001_0006.wav",
+   "group": "Enemy_Lockon_Player",
+   "source": "480528919.wav",
+   "ms": 990,
+   "text": "They've got a lock on you."
+  }
+ ],
+ "incoming_missile": [
+  {
+   "file": "incoming_missile/v0001_0013.wav",
+   "group": "Enemy_MSL_Player",
+   "source": "354567703.wav",
+   "ms": 984,
+   "text": "Missile inbound."
+  },
+  {
+   "file": "incoming_missile/v0001_0014.wav",
+   "group": "Enemy_MSL_Player",
+   "source": "6659588.wav",
+   "ms": 1629,
+   "text": "Missile closing in! Evasive action!"
+  }
+ ],
+ "target_destroyed": [
+  {
+   "file": "target_destroyed/v0001_0039.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "114674039.wav",
+   "ms": 925,
+   "text": "Bend it down!"
+  },
+  {
+   "file": "target_destroyed/v0001_0040.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "1018872766.wav",
+   "ms": 924,
+   "text": "Bandit Splashed!"
+  },
+  {
+   "file": "target_destroyed/v0001_0207.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "953212078.wav",
+   "ms": 1034,
+   "text": "Bandit destroyed!"
+  },
+  {
+   "file": "target_destroyed/v0001_0208.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "756049642.wav",
+   "ms": 1023,
+   "text": "Enemy neutralized."
+  },
+  {
+   "file": "target_destroyed/v0001_0209.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "779222770.wav",
+   "ms": 746,
+   "text": "They're down"
+  },
+  {
+   "file": "target_destroyed/v0001_0210.wav",
+   "group": "Player_Kill_Enemy",
+   "source": "223435786.wav",
+   "ms": 896,
+   "text": "Enemy splashed!"
+  }
+ ],
+ "missile_miss": [
+  {
+   "file": "missile_miss/v0001_0017.wav",
+   "group": "Player_MSL_Missshot_Enemy",
+   "source": "50772008.wav",
+   "ms": 1059,
+   "text": "Missile off target."
+  },
+  {
+   "file": "missile_miss/v0001_0018.wav",
+   "group": "Player_MSL_Missshot_Enemy",
+   "source": "399880621.wav",
+   "ms": 1127,
+   "text": "Failed to hit target"
+  },
+  {
+   "file": "missile_miss/v0001_0019.wav",
+   "group": "Player_MSL_Missshot_Enemy",
+   "source": "232959735.wav",
+   "ms": 1385,
+   "text": "Miss target still live"
+  },
+  {
+   "file": "missile_miss/v0001_0020.wav",
+   "group": "Player_MSL_Missshot_Enemy",
+   "source": "718980766.wav",
+   "ms": 1010,
+   "text": "Missile didn't land."
+  }
+ ],
+ "player_fire": [
+  {
+   "file": "player_fire/v0001_0009.wav",
+   "group": "Player_MSL",
+   "source": "982392689.wav",
+   "ms": 989,
+   "text": "Firing missiles."
+  },
+  {
+   "file": "player_fire/v0001_0010.wav",
+   "group": "Player_MSL",
+   "source": "525293392.wav",
+   "ms": 893,
+   "text": "Missiles away!"
+  },
+  {
+   "file": "player_fire/v0001_0133.wav",
+   "group": "Player_FOX2_Enemy",
+   "source": "542866587.wav",
+   "ms": 660,
+   "text": "Fox 2"
+  },
+  {
+   "file": "player_fire/v0001_0135.wav",
+   "group": "Player_FOX2_Enemy",
+   "source": "135358463.wav",
+   "ms": 656,
+   "text": "FOX 2"
+  }
+ ],
+ "enemy_behind": [
+  {
+   "file": "enemy_behind/v0001_0027.wav",
+   "group": "Enemy_Get_Behind_Player",
+   "source": "908941390.wav",
+   "ms": 991,
+   "text": "Enemy behind you!"
+  },
+  {
+   "file": "enemy_behind/v0001_0028.wav",
+   "group": "Enemy_Get_Behind_Player",
+   "source": "624521193.wav",
+   "ms": 991,
+   "text": "Enemy on your six!"
+  }
+ ],
+ "behind_enemy": [
+  {
+   "file": "behind_enemy/v0001_0023.wav",
+   "group": "Player_Get_Behind_Enemy",
+   "source": "43553111.wav",
+   "ms": 1119,
+   "text": "You're on the enemy six."
+  },
+  {
+   "file": "behind_enemy/v0001_0024.wav",
+   "group": "Player_Get_Behind_Enemy",
+   "source": "1060814438.wav",
+   "ms": 1126,
+   "text": "You're on the enemy's tail!"
+  }
+ ],
+ "missile_evaded": [
+  {
+   "file": "missile_evaded/v0001_0105.wav",
+   "group": "Player_Avoid_EnemyMSL",
+   "source": "702345480.wav",
+   "ms": 891,
+   "text": "Missile evaded."
+  },
+  {
+   "file": "missile_evaded/v0001_0106.wav",
+   "group": "Player_Avoid_EnemyMSL",
+   "source": "120027279.wav",
+   "ms": 998,
+   "text": "Dodged missile!"
+  }
+ ],
+ "hit_taken": [
+  {
+   "file": "hit_taken/v0001_0033.wav",
+   "group": "Enemy_HitMSL_Player",
+   "source": "175077756.wav",
+   "ms": 852,
+   "text": "Missile hit!"
+  },
+  {
+   "file": "hit_taken/v0001_0036.wav",
+   "group": "Enemy_HitMSL_Player",
+   "source": "864020996.wav",
+   "ms": 499,
+   "text": "You're hit!"
+  }
+ ],
+ "gun_range": [
+  {
+   "file": "gun_range/v0001_0119.wav",
+   "group": "Player_Gunrange",
+   "source": "489155113.wav",
+   "ms": 1031,
+   "text": "Target in gun range."
+  },
+  {
+   "file": "gun_range/v0001_0120.wav",
+   "group": "Player_Gunrange",
+   "source": "248887891.wav",
+   "ms": 892,
+   "text": "They're in gun range!"
+  },
+  {
+   "file": "gun_range/v0001_0121.wav",
+   "group": "Player_Gunrange",
+   "source": "153609100.wav",
+   "ms": 1035,
+   "text": "Enemy in gun range!"
+  },
+  {
+   "file": "gun_range/v0001_0122.wav",
+   "group": "Player_Gunrange",
+   "source": "550317407.wav",
+   "ms": 1124,
+   "text": "Enemy in gun range!"
+  }
+ ],
+ "missiles_low": [
+  {
+   "file": "missiles_low/v0001_0173.wav",
+   "group": "Player_MSL_Lessthan20",
+   "source": "352263803.wav",
+   "ms": 1029,
+   "text": "Low on missiles."
+  },
+  {
+   "file": "missiles_low/v0001_0174.wav",
+   "group": "Player_MSL_Lessthan20",
+   "source": "552099524.wav",
+   "ms": 1304,
+   "text": "Watch your missile supply!"
+  },
+  {
+   "file": "missiles_low/v0001_0175.wav",
+   "group": "Player_MSL_Lessthan20",
+   "source": "932237234.wav",
+   "ms": 1282,
+   "text": "Just a few missiles left."
+  },
+  {
+   "file": "missiles_low/v0001_0176.wav",
+   "group": "Player_MSL_Lessthan20",
+   "source": "359057919.wav",
+   "ms": 1230,
+   "text": "What's your missile stock?"
+  }
+ ],
+ "missiles_out": [
+  {
+   "file": "missiles_out/v0001_0177.wav",
+   "group": "Player_MSL_None",
+   "source": "929267943.wav",
+   "ms": 1051,
+   "text": "Missiles depleted."
+  },
+  {
+   "file": "missiles_out/v0001_0178.wav",
+   "group": "Player_MSL_None",
+   "source": "406858604.wav",
+   "ms": 1173,
+   "text": "No missiles left."
+  }
+ ],
+ "gun_low": [
+  {
+   "file": "gun_low/v0001_0189.wav",
+   "group": "Player_Gun_Lessthan20",
+   "source": "149274541.wav",
+   "ms": 1294,
+   "text": "Machine gun ammo low."
+  },
+  {
+   "file": "gun_low/v0001_0190.wav",
+   "group": "Player_Gun_Lessthan20",
+   "source": "267301428.wav",
+   "ms": 1594,
+   "text": "Machine gun ammo almost out."
+  },
+  {
+   "file": "gun_low/v0001_0191.wav",
+   "group": "Player_Gun_Lessthan20",
+   "source": "545731412.wav",
+   "ms": 1368,
+   "text": "Low on machine gun ammo."
+  },
+  {
+   "file": "gun_low/v0001_0192.wav",
+   "group": "Player_Gun_Lessthan20",
+   "source": "365261546.wav",
+   "ms": 1573,
+   "text": "Very low on machine gun ammo."
+  }
+ ],
+ "gun_out": [
+  {
+   "file": "gun_out/v0001_0193.wav",
+   "group": "Player_Gun_None",
+   "source": "890324448.wav",
+   "ms": 1225,
+   "text": "Out of machine gun ammo!"
+  },
+  {
+   "file": "gun_out/v0001_0194.wav",
+   "group": "Player_Gun_None",
+   "source": "172848329.wav",
+   "ms": 1422,
+   "text": "Machine gun ammo exhausted."
+  },
+  {
+   "file": "gun_out/v0001_0195.wav",
+   "group": "Player_Gun_None",
+   "source": "921490817.wav",
+   "ms": 1357,
+   "text": "Machine gun ammo gone!"
+  },
+  {
+   "file": "gun_out/v0001_0196.wav",
+   "group": "Player_Gun_None",
+   "source": "262406411.wav",
+   "ms": 1224,
+   "text": "Can't use machine guns."
+  }
+ ],
+ "clock_01": [
+  {
+   "file": "clock_01/v0001_0307.wav",
+   "group": "AWACS_Player_EnemyClockPosition_01",
+   "source": "932979052.wav",
+   "ms": 1120,
+   "text": "Bend it at one o'clock."
+  }
+ ],
+ "clock_02": [
+  {
+   "file": "clock_02/v0001_0308.wav",
+   "group": "AWACS_Player_EnemyClockPosition_02",
+   "source": "811758010.wav",
+   "ms": 1194,
+   "text": "Bandit at 2 o'clock!"
+  }
+ ],
+ "clock_03": [
+  {
+   "file": "clock_03/v0001_0309.wav",
+   "group": "AWACS_Player_EnemyClockPosition_03",
+   "source": "61611069.wav",
+   "ms": 1208,
+   "text": "Bandit at three o'clock!"
+  }
+ ],
+ "clock_04": [
+  {
+   "file": "clock_04/v0001_0310.wav",
+   "group": "AWACS_Player_EnemyClockPosition_04",
+   "source": "747300892.wav",
+   "ms": 1237,
+   "text": "Bandit at four o'clock!"
+  }
+ ],
+ "clock_05": [
+  {
+   "file": "clock_05/v0001_0311.wav",
+   "group": "AWACS_Player_EnemyClockPosition_05",
+   "source": "1005057080.wav",
+   "ms": 1206,
+   "text": "Bend it at five o'clock!"
+  }
+ ],
+ "clock_06": [
+  {
+   "file": "clock_06/v0001_0312.wav",
+   "group": "AWACS_Player_EnemyClockPosition_06",
+   "source": "412363801.wav",
+   "ms": 1254,
+   "text": "Bandit at 6 o'clock!"
+  }
+ ],
+ "clock_07": [
+  {
+   "file": "clock_07/v0001_0313.wav",
+   "group": "AWACS_Player_EnemyClockPosition_07",
+   "source": "56970300.wav",
+   "ms": 1249,
+   "text": "Bandit at 7 o'clock."
+  }
+ ],
+ "clock_08": [
+  {
+   "file": "clock_08/v0001_0314.wav",
+   "group": "AWACS_Player_EnemyClockPosition_08",
+   "source": "162240741.wav",
+   "ms": 1134,
+   "text": "Bandit at 8 o'clock!"
+  }
+ ],
+ "clock_09": [
+  {
+   "file": "clock_09/v0001_0315.wav",
+   "group": "AWACS_Player_EnemyClockPosition_09",
+   "source": "1059375746.wav",
+   "ms": 1143,
+   "text": "Bandit at 9 o'clock!"
+  }
+ ],
+ "clock_10": [
+  {
+   "file": "clock_10/v0001_0316.wav",
+   "group": "AWACS_Player_EnemyClockPosition_10",
+   "source": "12744997.wav",
+   "ms": 1180,
+   "text": "Bandit at 10 o'clock!"
+  }
+ ],
+ "clock_11": [
+  {
+   "file": "clock_11/v0001_0317.wav",
+   "group": "AWACS_Player_EnemyClockPosition_11",
+   "source": "236172089.wav",
+   "ms": 1260,
+   "text": "Bandit at 11 o'clock."
+  }
+ ],
+ "clock_12": [
+  {
+   "file": "clock_12/v0001_0318.wav",
+   "group": "AWACS_Player_EnemyClockPosition_12",
+   "source": "398596790.wav",
+   "ms": 1219,
+   "text": "Bandit at 12 o'clock!"
+  }
+ ],
+ "bearing_010": [
+  {
+   "file": "bearing_010/v0001_0271.wav",
+   "group": "AWACS_Player_EnemyAzimuth_010",
+   "source": "648424610.wav",
+   "ms": 1851,
+   "text": "Tally Bandit airing 010."
+  }
+ ],
+ "bearing_020": [
+  {
+   "file": "bearing_020/v0001_0272.wav",
+   "group": "AWACS_Player_EnemyAzimuth_020",
+   "source": "172132196.wav",
+   "ms": 1867,
+   "text": "Tally Bandit bearing 0-2-0"
+  }
+ ],
+ "bearing_030": [
+  {
+   "file": "bearing_030/v0001_0273.wav",
+   "group": "AWACS_Player_EnemyAzimuth_030",
+   "source": "232543137.wav",
+   "ms": 2012,
+   "text": "Tally Bandit Bearing 030"
+  }
+ ],
+ "bearing_040": [
+  {
+   "file": "bearing_040/v0001_0274.wav",
+   "group": "AWACS_Player_EnemyAzimuth_040",
+   "source": "1071903881.wav",
+   "ms": 1942,
+   "text": "Tally Bandit bearing 040."
+  }
+ ],
+ "bearing_050": [
+  {
+   "file": "bearing_050/v0001_0275.wav",
+   "group": "AWACS_Player_EnemyAzimuth_050",
+   "source": "969956215.wav",
+   "ms": 1956,
+   "text": "Tally Bandit bearing 050."
+  }
+ ],
+ "bearing_060": [
+  {
+   "file": "bearing_060/v0001_0276.wav",
+   "group": "AWACS_Player_EnemyAzimuth_060",
+   "source": "179697219.wav",
+   "ms": 1952,
+   "text": "Tally Bandit bearing 060."
+  }
+ ],
+ "bearing_070": [
+  {
+   "file": "bearing_070/v0001_0277.wav",
+   "group": "AWACS_Player_EnemyAzimuth_070",
+   "source": "1018128221.wav",
+   "ms": 1949,
+   "text": "TeleBandit bearing 070."
+  }
+ ],
+ "bearing_080": [
+  {
+   "file": "bearing_080/v0001_0278.wav",
+   "group": "AWACS_Player_EnemyAzimuth_080",
+   "source": "358442337.wav",
+   "ms": 1944,
+   "text": "Telebandit bearing 080."
+  }
+ ],
+ "bearing_090": [
+  {
+   "file": "bearing_090/v0001_0279.wav",
+   "group": "AWACS_Player_EnemyAzimuth_090",
+   "source": "281658561.wav",
+   "ms": 1910,
+   "text": "Tally Bandit bearing 090."
+  }
+ ],
+ "bearing_100": [
+  {
+   "file": "bearing_100/v0001_0280.wav",
+   "group": "AWACS_Player_EnemyAzimuth_100",
+   "source": "782607299.wav",
+   "ms": 1732,
+   "text": "Tally Bandit Bearing 100"
+  }
+ ],
+ "bearing_110": [
+  {
+   "file": "bearing_110/v0001_0281.wav",
+   "group": "AWACS_Player_EnemyAzimuth_110",
+   "source": "386385808.wav",
+   "ms": 1958,
+   "text": "Tally Bandit Bearing 110"
+  }
+ ],
+ "bearing_120": [
+  {
+   "file": "bearing_120/v0001_0282.wav",
+   "group": "AWACS_Player_EnemyAzimuth_120",
+   "source": "220618327.wav",
+   "ms": 1957,
+   "text": "Tally Bandit bearing 120."
+  }
+ ],
+ "bearing_130": [
+  {
+   "file": "bearing_130/v0001_0283.wav",
+   "group": "AWACS_Player_EnemyAzimuth_130",
+   "source": "79247488.wav",
+   "ms": 1996,
+   "text": "Tally Bandit Bearing 130"
+  }
+ ],
+ "bearing_140": [
+  {
+   "file": "bearing_140/v0001_0284.wav",
+   "group": "AWACS_Player_EnemyAzimuth_140",
+   "source": "2391073.wav",
+   "ms": 1952,
+   "text": "Tally Bandit bearing 140."
+  }
+ ],
+ "bearing_150": [
+  {
+   "file": "bearing_150/v0001_0285.wav",
+   "group": "AWACS_Player_EnemyAzimuth_150",
+   "source": "662964945.wav",
+   "ms": 1938,
+   "text": "Tally Bandit Bearing 150"
+  }
+ ],
+ "bearing_160": [
+  {
+   "file": "bearing_160/v0001_0286.wav",
+   "group": "AWACS_Player_EnemyAzimuth_160",
+   "source": "821655140.wav",
+   "ms": 2053,
+   "text": "Tally Bandit Bearing 160"
+  }
+ ],
+ "bearing_170": [
+  {
+   "file": "bearing_170/v0001_0287.wav",
+   "group": "AWACS_Player_EnemyAzimuth_170",
+   "source": "927138339.wav",
+   "ms": 1990,
+   "text": "Telebandit bearing one seven zero"
+  }
+ ],
+ "bearing_180": [
+  {
+   "file": "bearing_180/v0001_0288.wav",
+   "group": "AWACS_Player_EnemyAzimuth_180",
+   "source": "735120613.wav",
+   "ms": 1834,
+   "text": "Tally Bandit Bearing 180"
+  }
+ ],
+ "bearing_190": [
+  {
+   "file": "bearing_190/v0001_0289.wav",
+   "group": "AWACS_Player_EnemyAzimuth_190",
+   "source": "749181774.wav",
+   "ms": 2023,
+   "text": "Tally Bandit bearing 190."
+  }
+ ],
+ "bearing_200": [
+  {
+   "file": "bearing_200/v0001_0290.wav",
+   "group": "AWACS_Player_EnemyAzimuth_200",
+   "source": "556483718.wav",
+   "ms": 1850,
+   "text": "Telebandit Bearing 2-0-0"
+  }
+ ],
+ "bearing_210": [
+  {
+   "file": "bearing_210/v0001_0291.wav",
+   "group": "AWACS_Player_EnemyAzimuth_210",
+   "source": "837596240.wav",
+   "ms": 2001,
+   "text": "Tally Bandit Bearing 210"
+  }
+ ],
+ "bearing_220": [
+  {
+   "file": "bearing_220/v0001_0292.wav",
+   "group": "AWACS_Player_EnemyAzimuth_220",
+   "source": "691288522.wav",
+   "ms": 1933,
+   "text": "Telly Bandit Bearing 220"
+  }
+ ],
+ "bearing_230": [
+  {
+   "file": "bearing_230/v0001_0293.wav",
+   "group": "AWACS_Player_EnemyAzimuth_230",
+   "source": "621838373.wav",
+   "ms": 2016,
+   "text": "Telly Bandit Bearing 230"
+  }
+ ],
+ "bearing_240": [
+  {
+   "file": "bearing_240/v0001_0294.wav",
+   "group": "AWACS_Player_EnemyAzimuth_240",
+   "source": "721778264.wav",
+   "ms": 2033,
+   "text": "Tally Bandit bearing 240."
+  }
+ ],
+ "bearing_250": [
+  {
+   "file": "bearing_250/v0001_0295.wav",
+   "group": "AWACS_Player_EnemyAzimuth_250",
+   "source": "898344122.wav",
+   "ms": 1976,
+   "text": "Telebandit bearing 250."
+  }
+ ],
+ "bearing_260": [
+  {
+   "file": "bearing_260/v0001_0296.wav",
+   "group": "AWACS_Player_EnemyAzimuth_260",
+   "source": "792146135.wav",
+   "ms": 2000,
+   "text": "Tally Bandit bearing 260."
+  }
+ ],
+ "bearing_270": [
+  {
+   "file": "bearing_270/v0001_0297.wav",
+   "group": "AWACS_Player_EnemyAzimuth_270",
+   "source": "148218160.wav",
+   "ms": 1983,
+   "text": "Tally Bandit bearing 270."
+  }
+ ],
+ "bearing_280": [
+  {
+   "file": "bearing_280/v0001_0298.wav",
+   "group": "AWACS_Player_EnemyAzimuth_280",
+   "source": "752792582.wav",
+   "ms": 2016,
+   "text": "Tally Bandit bearing 280."
+  }
+ ],
+ "bearing_290": [
+  {
+   "file": "bearing_290/v0001_0299.wav",
+   "group": "AWACS_Player_EnemyAzimuth_290",
+   "source": "1042563846.wav",
+   "ms": 1964,
+   "text": "Telebandit bearing 290."
+  }
+ ],
+ "bearing_300": [
+  {
+   "file": "bearing_300/v0001_0300.wav",
+   "group": "AWACS_Player_EnemyAzimuth_300",
+   "source": "40602968.wav",
+   "ms": 1859,
+   "text": "Tally Bandit Bearing 300"
+  }
+ ],
+ "bearing_310": [
+  {
+   "file": "bearing_310/v0001_0301.wav",
+   "group": "AWACS_Player_EnemyAzimuth_310",
+   "source": "709900180.wav",
+   "ms": 1881,
+   "text": "Tally Bandit bearing 310."
+  }
+ ],
+ "bearing_320": [
+  {
+   "file": "bearing_320/v0001_0302.wav",
+   "group": "AWACS_Player_EnemyAzimuth_320",
+   "source": "72396919.wav",
+   "ms": 2011,
+   "text": "Telebandit bearing 320."
+  }
+ ],
+ "bearing_330": [
+  {
+   "file": "bearing_330/v0001_0303.wav",
+   "group": "AWACS_Player_EnemyAzimuth_330",
+   "source": "226024262.wav",
+   "ms": 1919,
+   "text": "Tally Bandit bearing 330."
+  }
+ ],
+ "bearing_340": [
+  {
+   "file": "bearing_340/v0001_0304.wav",
+   "group": "AWACS_Player_EnemyAzimuth_340",
+   "source": "581010662.wav",
+   "ms": 1997,
+   "text": "Tally Bandit bearing 340."
+  }
+ ],
+ "bearing_350": [
+  {
+   "file": "bearing_350/v0001_0305.wav",
+   "group": "AWACS_Player_EnemyAzimuth_350",
+   "source": "836696253.wav",
+   "ms": 2012,
+   "text": "Telebandit bearing 350."
+  }
+ ],
+ "bearing_360": [
+  {
+   "file": "bearing_360/v0001_0306.wav",
+   "group": "AWACS_Player_EnemyAzimuth_360",
+   "source": "1014989745.wav",
+   "ms": 2008,
+   "text": "Tally Bandit bearing 360."
+  }
+ ]
+}

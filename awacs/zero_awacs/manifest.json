@@ -1,0 +1,179 @@
+{
+  "id": "zero_awacs",
+  "label": "AC Zero AWACS (Eagle Eye)",
+  "speaker": "AWACS Eagle Eye",
+  "source_game": "Ace Combat Zero: The Belkan War",
+  "source_recording": "Local all-radio-comms compilation with the game radio effect already present",
+  "transcript_sources": [
+    "https://acecombat.wiki.gg/wiki/Category:Ace_Combat_Zero:_The_Belkan_War_transcripts",
+    "https://acecombat.wiki.gg/wiki/AWACS_Eagle_Eye",
+    "https://acecombat.wiki.gg/wiki/Transcript:The_Round_Table",
+    "https://acecombat.wiki.gg/wiki/Transcript:The_Valley_of_Kings"
+  ],
+  "curation": "Short, single-call clips selected manually; merged, campaign-specific, and misattributed lines removed.",
+  "clips": [
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/zero_awacs_01.mp3",
+      "text": "Enemies on radar. Exercise caution.",
+      "source_segment": "lines_out/aczero/awacs/0009_0h29m56s.mp3",
+      "duration_ms": 2299,
+      "verification": "wiki_speaker_exact",
+      "transcript_source": "https://acecombat.wiki.gg/wiki/Transcript:The_Round_Table"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/zero_awacs_02.mp3",
+      "text": "Galm Team, engage.",
+      "source_segment": "lines_out/aczero/awacs/0010_0h29m59s.mp3",
+      "duration_ms": 1515,
+      "verification": "wiki_speaker_exact",
+      "transcript_source": "https://acecombat.wiki.gg/wiki/Transcript:The_Round_Table"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/zero_awacs_03.mp3",
+      "text": "Warning! Radar shows additional craft approaching Area B7R at high speed.",
+      "source_segment": "lines_out/aczero/awacs/0011_0h30m01s.mp3",
+      "duration_ms": 4415,
+      "verification": "wiki_speaker_exact",
+      "transcript_source": "https://acecombat.wiki.gg/wiki/Transcript:The_Round_Table"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/zero_awacs_04.mp3",
+      "text": "Warning, enemy reinforcements detected.",
+      "source_segment": "lines_out/aczero/awacs/0140_0h35m43s.mp3",
+      "duration_ms": 2403,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/zero_awacs_05.mp3",
+      "text": "Warning! Enemy fighters ahead! Prepare to engage!",
+      "source_segment": "lines_out/aczero/awacs/0172_0h37m18s.mp3",
+      "duration_ms": 2900,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "lock_warning",
+      "file": "lock_warning/zero_awacs_01.mp3",
+      "text": "They've got a lock!",
+      "source_segment": "lines_out/aczero/awacs/0068_0h32m16s.mp3",
+      "duration_ms": 914,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "lock_warning",
+      "file": "lock_warning/zero_awacs_02.mp3",
+      "text": "Warning! The enemy is tracking you on radar!",
+      "source_segment": "lines_out/aczero/awacs/0433_0h50m49s.mp3",
+      "duration_ms": 2247,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "lock_warning",
+      "file": "lock_warning/zero_awacs_03.mp3",
+      "text": "Warning! The enemy's locked onto you!",
+      "source_segment": "lines_out/aczero/awacs/0434_0h50m52s.mp3",
+      "duration_ms": 1907,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "incoming_missile",
+      "file": "incoming_missile/zero_awacs_01.mp3",
+      "text": "Break, missile!",
+      "source_segment": "lines_out/aczero/awacs/0437_0h51m01s.mp3",
+      "duration_ms": 1045,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "incoming_missile",
+      "file": "incoming_missile/zero_awacs_02.mp3",
+      "text": "Missile warning!",
+      "source_segment": "lines_out/aczero/awacs/0438_0h51m03s.mp3",
+      "duration_ms": 993,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "incoming_missile",
+      "file": "incoming_missile/zero_awacs_03.mp3",
+      "text": "Warning! Long-range missile incoming!",
+      "source_segment": "lines_out/aczero/awacs/0572_0h56m03s.mp3",
+      "duration_ms": 2116,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/zero_awacs_01.mp3",
+      "text": "Fox 1.",
+      "source_segment": "lines_out/aczero/awacs/0453_0h51m34s.mp3",
+      "duration_ms": 810,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/zero_awacs_02.mp3",
+      "text": "Fox 2.",
+      "source_segment": "lines_out/aczero/awacs/0457_0h51m44s.mp3",
+      "duration_ms": 758,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/zero_awacs_03.mp3",
+      "text": "Missile launched.",
+      "source_segment": "lines_out/aczero/awacs/0463_0h51m53s.mp3",
+      "duration_ms": 1045,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/zero_awacs_01.mp3",
+      "text": "Bandit down!",
+      "source_segment": "lines_out/aczero/awacs/0508_0h53m18s.mp3",
+      "duration_ms": 1045,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/zero_awacs_02.mp3",
+      "text": "Enemy aircraft down.",
+      "source_segment": "lines_out/aczero/awacs/0510_0h53m22s.mp3",
+      "duration_ms": 1620,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/zero_awacs_03.mp3",
+      "text": "Target destroyed.",
+      "source_segment": "lines_out/aczero/awacs/0522_0h53m46s.mp3",
+      "duration_ms": 1123,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/zero_awacs_04.mp3",
+      "text": "Ground target destroyed.",
+      "source_segment": "lines_out/aczero/awacs/0537_0h54m22s.mp3",
+      "duration_ms": 1489,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "missile_miss",
+      "file": "missile_miss/zero_awacs_01.mp3",
+      "text": "Missed!",
+      "source_segment": "lines_out/aczero/awacs/0504_0h53m11s.mp3",
+      "duration_ms": 601,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "missile_miss",
+      "file": "missile_miss/zero_awacs_02.mp3",
+      "text": "Missed the target.",
+      "source_segment": "lines_out/aczero/awacs/0507_0h53m16s.mp3",
+      "duration_ms": 940,
+      "verification": "speaker_chapter_manual"
+    }
+  ]
+}

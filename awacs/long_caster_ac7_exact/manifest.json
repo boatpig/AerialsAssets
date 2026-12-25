@@ -1,0 +1,137 @@
+[
+  {
+    "event": "enemy_detected",
+    "file": "enemy_detected/003427_SFX_192747214.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_192747214",
+    "confidence": 0.720792829990387,
+    "source_path": "awacs_media\\99051a5a55fb\\003427_SFX_192747214.wav"
+  },
+  {
+    "event": "enemy_detected",
+    "file": "enemy_detected/007718_SFX_432961597.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_432961597",
+    "confidence": 0.8161332607269287,
+    "source_path": "awacs_media\\99051a5a55fb\\007718_SFX_432961597.wav"
+  },
+  {
+    "event": "lock_warning",
+    "file": "lock_warning/003390_SFX_190185297.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_190185297",
+    "confidence": 0.7125425338745117,
+    "source_path": "awacs_media\\99051a5a55fb\\003390_SFX_190185297.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/004653_SFX_261534943.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_261534943",
+    "confidence": 0.8504194021224976,
+    "source_path": "awacs_media\\99051a5a55fb\\004653_SFX_261534943.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/009269_SFX_519063368.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_519063368",
+    "confidence": 0.8253755569458008,
+    "source_path": "awacs_media\\99051a5a55fb\\009269_SFX_519063368.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/009738_SFX_546427123.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_546427123",
+    "confidence": 0.794131338596344,
+    "source_path": "awacs_media\\99051a5a55fb\\009738_SFX_546427123.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/009882_SFX_554003330.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_554003330",
+    "confidence": 0.6817620992660522,
+    "source_path": "awacs_media\\99051a5a55fb\\009882_SFX_554003330.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/013128_SFX_737649580.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_737649580",
+    "confidence": 0.7292870283126831,
+    "source_path": "awacs_media\\99051a5a55fb\\013128_SFX_737649580.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/013741_SFX_771255859.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_771255859",
+    "confidence": 0.6929453611373901,
+    "source_path": "awacs_media\\99051a5a55fb\\013741_SFX_771255859.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/016446_SFX_923287852.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_923287852",
+    "confidence": 0.7752650380134583,
+    "source_path": "awacs_media\\99051a5a55fb\\016446_SFX_923287852.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/018429_SFX_1033286260.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_1033286260",
+    "confidence": 0.7889901399612427,
+    "source_path": "awacs_media\\99051a5a55fb\\018429_SFX_1033286260.wav"
+  },
+  {
+    "event": "objective",
+    "file": "objective/010711_SFX_600114097.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_600114097",
+    "confidence": 0.8208249807357788,
+    "source_path": "awacs_media\\99051a5a55fb\\010711_SFX_600114097.wav"
+  },
+  {
+    "event": "player_fire",
+    "file": "player_fire/018285_SFX_1026267030.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_1026267030",
+    "confidence": 0.6588447690010071,
+    "source_path": "awacs_media\\99051a5a55fb\\018285_SFX_1026267030.wav"
+  },
+  {
+    "event": "target_destroyed",
+    "file": "target_destroyed/000109_SFX_5941165.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_5941165",
+    "confidence": 0.7446871995925903,
+    "source_path": "awacs_media\\99051a5a55fb\\000109_SFX_5941165.wav"
+  },
+  {
+    "event": "target_destroyed",
+    "file": "target_destroyed/009197_SFX_515014334.wav",
+    "mission": "ac7",
+    "speaker": "long_caster",
+    "media_name": "SFX_515014334",
+    "confidence": 0.7424581050872803,
+    "source_path": "awacs_media\\99051a5a55fb\\009197_SFX_515014334.wav"
+  }
+]

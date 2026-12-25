@@ -1,0 +1,29 @@
+{
+  "profile_id": "ac7_awacs_radio_v1",
+  "baked_into_assets": true,
+  "pack_id": "bandog_ac7_exact",
+  "source_game": "Ace Combat 7: Skies Unknown",
+  "source_container": "Nimbus/Content/WwiseAudio/Windows/voice_en.pck",
+  "source_sha256": "37f2b56113fd4830b9fe030e0db898ad23b66131345c596ace173796fa181242",
+  "output_format": {
+    "codec": "pcm_s16le",
+    "channels": 1,
+    "sample_rate_hz": 48000
+  },
+  "processing": {
+    "method": "offline_spectral_match",
+    "preset": "match",
+    "ffmpeg_filter": "highpass=f=431,lowpass=f=3338,firequalizer=gain_entry='entry(200,-18);entry(300,-18);entry(450,-13.6);entry(600,-9.1);entry(900,0.9);entry(1200,4.3);entry(1600,6);entry(2200,4.3);entry(2800,5.5);entry(3400,-2.5)',acompressor=threshold=-20dB:ratio=3.5:attack=5:release=120:makeup=3,loudnorm=I=-16:TP=-1.5:LRA=11",
+    "hiss_added": false
+  },
+  "game_effect_evidence": {
+    "sound_banks": [
+      "Nimbus/Content/WwiseAudio/Windows/Init.bnk",
+      "Nimbus/Content/WwiseAudio/Windows/English(US)/voice.bnk"
+    ],
+    "plugin_name": "bnsRadio",
+    "plugin_id": "0x039B2FD3",
+    "parameter_blocks": "4 x 60 bytes",
+    "implementation_status": "The proprietary plugin implementation and parameter names are not shipped. The baked filter is an acoustic match to captured Ace Combat radio output, not a claim that FFmpeg emulates the plugin instruction-for-instruction."
+  }
+}

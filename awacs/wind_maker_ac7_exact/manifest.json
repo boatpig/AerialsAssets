@@ -1,0 +1,65 @@
+[
+  {
+    "event": "enemy_detected",
+    "file": "enemy_detected/009557_SFX_536323921.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_536323921",
+    "confidence": 0.7910975813865662,
+    "source_path": "awacs_media\\99051a5a55fb\\009557_SFX_536323921.wav"
+  },
+  {
+    "event": "enemy_detected",
+    "file": "enemy_detected/012731_SFX_712164270.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_712164270",
+    "confidence": 0.8198384046554565,
+    "source_path": "awacs_media\\99051a5a55fb\\012731_SFX_712164270.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/000006_SFX_479630.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_479630",
+    "confidence": 0.5514293313026428,
+    "source_path": "awacs_media\\99051a5a55fb\\000006_SFX_479630.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/010170_SFX_570790931.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_570790931",
+    "confidence": 0.6738371849060059,
+    "source_path": "awacs_media\\99051a5a55fb\\010170_SFX_570790931.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/014101_SFX_792256786.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_792256786",
+    "confidence": 0.6638626456260681,
+    "source_path": "awacs_media\\99051a5a55fb\\014101_SFX_792256786.wav"
+  },
+  {
+    "event": "misc",
+    "file": "misc/018970_SFX_1062883952.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_1062883952",
+    "confidence": 0.5631078481674194,
+    "source_path": "awacs_media\\99051a5a55fb\\018970_SFX_1062883952.wav"
+  },
+  {
+    "event": "target_destroyed",
+    "file": "target_destroyed/015508_SFX_871308169.wav",
+    "mission": "ac7",
+    "speaker": "wind_maker",
+    "media_name": "SFX_871308169",
+    "confidence": 0.6469950675964355,
+    "source_path": "awacs_media\\99051a5a55fb\\015508_SFX_871308169.wav"
+  }
+]

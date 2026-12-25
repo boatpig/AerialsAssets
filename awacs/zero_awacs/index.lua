@@ -1,0 +1,57 @@
+-- Curated AWACS pack. event -> { clip files }.
+return {
+  _durations_ms = {
+    ["enemy_detected/zero_awacs_01.mp3"] = 2299,
+    ["enemy_detected/zero_awacs_02.mp3"] = 1515,
+    ["enemy_detected/zero_awacs_03.mp3"] = 4415,
+    ["enemy_detected/zero_awacs_04.mp3"] = 2403,
+    ["enemy_detected/zero_awacs_05.mp3"] = 2900,
+    ["lock_warning/zero_awacs_01.mp3"] = 914,
+    ["lock_warning/zero_awacs_02.mp3"] = 2247,
+    ["lock_warning/zero_awacs_03.mp3"] = 1907,
+    ["incoming_missile/zero_awacs_01.mp3"] = 1045,
+    ["incoming_missile/zero_awacs_02.mp3"] = 993,
+    ["incoming_missile/zero_awacs_03.mp3"] = 2116,
+    ["player_fire/zero_awacs_01.mp3"] = 810,
+    ["player_fire/zero_awacs_02.mp3"] = 758,
+    ["player_fire/zero_awacs_03.mp3"] = 1045,
+    ["target_destroyed/zero_awacs_01.mp3"] = 1045,
+    ["target_destroyed/zero_awacs_02.mp3"] = 1620,
+    ["target_destroyed/zero_awacs_03.mp3"] = 1123,
+    ["target_destroyed/zero_awacs_04.mp3"] = 1489,
+    ["missile_miss/zero_awacs_01.mp3"] = 601,
+    ["missile_miss/zero_awacs_02.mp3"] = 940,
+  },
+  enemy_detected = {
+    "enemy_detected/zero_awacs_01.mp3",
+    "enemy_detected/zero_awacs_02.mp3",
+    "enemy_detected/zero_awacs_03.mp3",
+    "enemy_detected/zero_awacs_04.mp3",
+    "enemy_detected/zero_awacs_05.mp3",
+  },
+  lock_warning = {
+    "lock_warning/zero_awacs_01.mp3",
+    "lock_warning/zero_awacs_02.mp3",
+    "lock_warning/zero_awacs_03.mp3",
+  },
+  incoming_missile = {
+    "incoming_missile/zero_awacs_01.mp3",
+    "incoming_missile/zero_awacs_02.mp3",
+    "incoming_missile/zero_awacs_03.mp3",
+  },
+  player_fire = {
+    "player_fire/zero_awacs_01.mp3",
+    "player_fire/zero_awacs_02.mp3",
+    "player_fire/zero_awacs_03.mp3",
+  },
+  target_destroyed = {
+    "target_destroyed/zero_awacs_01.mp3",
+    "target_destroyed/zero_awacs_02.mp3",
+    "target_destroyed/zero_awacs_03.mp3",
+    "target_destroyed/zero_awacs_04.mp3",
+  },
+  missile_miss = {
+    "missile_miss/zero_awacs_01.mp3",
+    "missile_miss/zero_awacs_02.mp3",
+  },
+}

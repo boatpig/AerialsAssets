@@ -1,0 +1,162 @@
+{
+  "id": "sky_eye",
+  "label": "AC5 AWACS (Thunderhead)",
+  "speaker": "AWACS Thunderhead",
+  "source_game": "Ace Combat 5: The Unsung War",
+  "source_recording": "Local all-radio-comms compilation with the game radio effect already present",
+  "transcript_sources": [
+    "https://acecombat.wiki.gg/wiki/Category:Ace_Combat_5:_The_Unsung_War_transcripts",
+    "https://acecombat.wiki.gg/wiki/AWACS_Thunderhead",
+    "https://acecombat.wiki.gg/wiki/Transcript:Shorebirds",
+    "https://acecombat.wiki.gg/wiki/Transcript:Final_Option"
+  ],
+  "curation": "Short, single-call clips selected manually; merged, campaign-specific, and misattributed lines removed.",
+  "clips": [
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/sky_eye_01.mp3",
+      "text": "Warning, we have four high-speed bogeys inbound.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0000_4h33m09s.mp3",
+      "duration_ms": 2821,
+      "verification": "wiki_speaker_exact",
+      "transcript_source": "https://acecombat.wiki.gg/wiki/Transcript:Shorebirds"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/sky_eye_02.mp3",
+      "text": "Multiple bogeys inbound. Closing fast.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0006_4h33m35s.mp3",
+      "duration_ms": 3109,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/sky_eye_03.mp3",
+      "text": "Approaching enemy formation confirmed.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0081_4h36m52s.mp3",
+      "duration_ms": 2142,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/sky_eye_04.mp3",
+      "text": "I hate to say this now, but there's a second enemy wave approaching.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0100_4h37m45s.mp3",
+      "duration_ms": 3657,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "enemy_detected",
+      "file": "enemy_detected/sky_eye_05.mp3",
+      "text": "New enemy formation detected.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0253_4h45m01s.mp3",
+      "duration_ms": 1724,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "lock_warning",
+      "file": "lock_warning/sky_eye_01.mp3",
+      "text": "Enemy radar spike!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0794_5h14m07s.mp3",
+      "duration_ms": 1437,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "lock_warning",
+      "file": "lock_warning/sky_eye_02.mp3",
+      "text": "Hard enemy radar spike!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0795_5h14m09s.mp3",
+      "duration_ms": 2456,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "incoming_missile",
+      "file": "incoming_missile/sky_eye_01.mp3",
+      "text": "Warning! Inbound missile!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0373_4h52m28s.mp3",
+      "duration_ms": 1306,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "incoming_missile",
+      "file": "incoming_missile/sky_eye_02.mp3",
+      "text": "Warning, inbound missile!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0796_5h14m12s.mp3",
+      "duration_ms": 1646,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/sky_eye_01.mp3",
+      "text": "Missile launched.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0799_5h14m17s.mp3",
+      "duration_ms": 1228,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/sky_eye_02.mp3",
+      "text": "Fox 2.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0800_5h14m19s.mp3",
+      "duration_ms": 836,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "player_fire",
+      "file": "player_fire/sky_eye_03.mp3",
+      "text": "Missile launch!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0510_4h58m15s.mp3",
+      "duration_ms": 836,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/sky_eye_01.mp3",
+      "text": "All unknown bogey aircraft destroyed.",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0136_4h39m17s.mp3",
+      "duration_ms": 2299,
+      "verification": "wiki_speaker_exact",
+      "transcript_source": "https://acecombat.wiki.gg/wiki/Transcript:Shorebirds"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/sky_eye_02.mp3",
+      "text": "Enemy plane shot down!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0748_5h12m23s.mp3",
+      "duration_ms": 1620,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/sky_eye_03.mp3",
+      "text": "Bandit down!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0749_5h12m25s.mp3",
+      "duration_ms": 1071,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/sky_eye_04.mp3",
+      "text": "Enemy aircraft shot down!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0760_5h12m42s.mp3",
+      "duration_ms": 1672,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "target_destroyed",
+      "file": "target_destroyed/sky_eye_05.mp3",
+      "text": "Enemy vehicle destroyed!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0767_5h12m59s.mp3",
+      "duration_ms": 1620,
+      "verification": "speaker_chapter_manual"
+    },
+    {
+      "event": "missile_miss",
+      "file": "missile_miss/sky_eye_01.mp3",
+      "text": "Missed!",
+      "source_segment": "lines_out/ac5/awacs_thunderhead/0803_5h14m27s.mp3",
+      "duration_ms": 784,
+      "verification": "speaker_chapter_manual"
+    }
+  ]
+}
